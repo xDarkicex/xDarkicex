@@ -82,14 +82,16 @@ LIMIT 1
 |:---|:---|:---:|
 | **[libravdb](https://github.com/xDarkicex/libravdb)** | Single-file embedded database — relational SQL, graph, vector, temporal | Go |
 | **[lexer](https://github.com/xDarkicex/lexer)** | SWAR-accelerated lexer for the LibraVDB query language | Go |
-| **[mneme](https://github.com/xDarkicex/mneme)** | Spec-driven task DAG & durable project memory for humans and coding agents | Go |
+| **mneme** | Spec-driven task DAG & durable project memory for humans and coding agents | Go |
 | **[libra-skill](https://github.com/xDarkicex/libra-skill)** | Versioned, queryable knowledge and durable workflows for coding agents — one Go CLI, no daemon | Go |
-| **[libra-skill-hub](https://github.com/xDarkicex/libra-skill-hub)** | Published skill library (11 skills) for the libra-skill CLI | Skills |
-| **[libra-relay](https://github.com/xDarkicex/libra-relay)** | Zero-daemon embedded multi-agent communication relay over per-project LibraVDB | Go |
-| **[libra-exec](https://github.com/xDarkicex/libra-exec)** | Deterministic, parent-authored delegated execution over LibraVDB | Go |
+| **libra-skill-hub** | Published skill library (11 skills) for the libra-skill CLI | Skills |
+| **libra-relay** | Zero-daemon embedded multi-agent communication relay over per-project LibraVDB | Go |
+| **libra-exec** | Deterministic, parent-authored delegated execution over LibraVDB | Go |
 | **[mcp-libravdb-server](https://github.com/xDarkicex/mcp-libravdb-server)** | Official MCP server for the libravdbd cognitive memory kernel | Go |
 | **[openclaw-memory-libravdb](https://github.com/xDarkicex/openclaw-memory-libravdb)** | Local-first memory engine for OpenClaw — hybrid vector recall, compaction, gating (npm) | TypeScript |
 | **[hermes-memory-libravdb](https://github.com/xDarkicex/hermes-memory-libravdb)** | Official Hermes libraVDB memory plugin | Python |
+
+*Private repositories are listed by name only.*
 
 ---
 
@@ -107,7 +109,7 @@ Built for zero allocations, off-heap memory and deterministic behaviour on hot p
 | **[liteLRU](https://github.com/xDarkicex/liteLRU)** | 100% lock-free LRU cache with a hybrid memory architecture, built for the nanite router's hot path | Go |
 | **[gobdd](https://github.com/xDarkicex/gobdd)** | Zero-allocation OBDDs for Go — full Buddy parity, off-heap memory, level indirection, modal logic integration | Go |
 | **[logic](https://github.com/xDarkicex/logic)** | Complete reasoning engine in pure Go — classical, Kissat-derived CDCL SAT, modal (Kripke), LTL/epistemic, fuzzy; 670+ tests, race-clean | Go |
-| **[pupate](https://github.com/xDarkicex/pupate)** | High-throughput Markdown ⇄ HTML conversion and document ingestion engine with pooled SoA storage | Go |
+| **pupate** | High-throughput Markdown ⇄ HTML conversion and document ingestion engine with pooled SoA storage | Go |
 | **[calc-cli](https://github.com/xDarkicex/calc-cli)** | Deterministic math & bitwise calculator for AI agents — exact rationals, symbolic algebra, JSON/JSONL — built on libqalculate | Go · C++ |
 | **[pidpeek](https://github.com/xDarkicex/pidpeek)** | Cross-platform process metrics (RSS, VMS, CPU time, threads) — no CGO, no shell execution | Go |
 
