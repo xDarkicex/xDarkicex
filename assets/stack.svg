@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="362" viewBox="0 0 880 362" role="img" aria-labelledby="st sd" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="st">The stack at a glance</title>
+  <desc id="sd">LibraVDB agent tooling, services, primitives and the single-file database underneath</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#101926"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6EE7B7"/><stop offset="0.5" stop-color="#A78BFA"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+    <linearGradient id="found" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A78BFA" stop-opacity="0.18"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0.18"/></linearGradient>
+    <linearGradient id="fstroke" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6EE7B7"/><stop offset="0.5" stop-color="#A78BFA"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
+    <clipPath id="card"><rect x="0.5" y="0.5" width="879" height="361" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect x="0.5" y="0.5" width="879" height="361" fill="url(#bg)"/>
+    <rect x="0" y="0" width="880" height="4" fill="url(#edge)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="361" rx="18" fill="none" stroke="#30363d"/>
+  <text x="40" y="48" font-size="21" font-weight="700" fill="#e6edf3" letter-spacing="0.2">The Stack at a Glance</text>
+  <text x="40" y="70" font-size="13" fill="#8b949e">Projects grouped by layer — from agent tooling to the data engine at the core.</text>
+  <g>
+    <text x="40" y="123" font-size="10.5" font-weight="700" fill="#6e7681" letter-spacing="1.2">AGENT TOOLING</text>
+    <rect x="160" y="98" width="90" height="26" rx="8" fill="#161b22" stroke="#A78BFA" stroke-opacity="0.45"/><text x="205.0" y="115.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">libra-skill</text>
+    <rect x="257" y="98" width="50" height="26" rx="8" fill="#161b22" stroke="#A78BFA" stroke-opacity="0.45"/><text x="282.0" y="115.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">mneme</text>
+    <rect x="314" y="98" width="90" height="26" rx="8" fill="#161b22" stroke="#A78BFA" stroke-opacity="0.45"/><text x="359.0" y="115.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">libra-relay</text>
+    <rect x="411" y="98" width="83" height="26" rx="8" fill="#161b22" stroke="#A78BFA" stroke-opacity="0.45"/><text x="452.5" y="115.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">libra-exec</text>
+    <rect x="501" y="98" width="142" height="26" rx="8" fill="#161b22" stroke="#A78BFA" stroke-opacity="0.45"/><text x="572.0" y="115.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">mcp-libravdb-server</text>
+    <rect x="650" y="98" width="116" height="26" rx="8" fill="#161b22" stroke="#A78BFA" stroke-opacity="0.45"/><text x="708.0" y="115.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">openclaw-memory</text>
+  </g>
+  <g>
+    <text x="40" y="175" font-size="10.5" font-weight="700" fill="#6e7681" letter-spacing="1.2">SERVICES</text>
+    <rect x="160" y="150" width="90" height="26" rx="8" fill="#161b22" stroke="#22D3EE" stroke-opacity="0.45"/><text x="205.0" y="167.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">switchboard</text>
+    <rect x="257" y="150" width="70" height="26" rx="8" fill="#161b22" stroke="#22D3EE" stroke-opacity="0.45"/><text x="292.0" y="167.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">calc-cli</text>
+    <rect x="334" y="150" width="57" height="26" rx="8" fill="#161b22" stroke="#22D3EE" stroke-opacity="0.45"/><text x="362.5" y="167.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">nanite</text>
+    <rect x="398" y="150" width="83" height="26" rx="8" fill="#161b22" stroke="#22D3EE" stroke-opacity="0.45"/><text x="439.5" y="167.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">nanite-gsx</text>
+    <rect x="488" y="150" width="57" height="26" rx="8" fill="#161b22" stroke="#22D3EE" stroke-opacity="0.45"/><text x="516.5" y="167.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">pupate</text>
+  </g>
+  <g>
+    <text x="40" y="227" font-size="10.5" font-weight="700" fill="#6e7681" letter-spacing="1.2">PRIMITIVES</text>
+    <rect x="160" y="202" width="57" height="26" rx="8" fill="#161b22" stroke="#6EE7B7" stroke-opacity="0.45"/><text x="188.5" y="219.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">memory</text>
+    <rect x="224" y="202" width="64" height="26" rx="8" fill="#161b22" stroke="#6EE7B7" stroke-opacity="0.45"/><text x="256.0" y="219.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">liteLRU</text>
+    <rect x="295" y="202" width="57" height="26" rx="8" fill="#161b22" stroke="#6EE7B7" stroke-opacity="0.45"/><text x="323.5" y="219.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">steady</text>
+    <rect x="359" y="202" width="50" height="26" rx="8" fill="#161b22" stroke="#6EE7B7" stroke-opacity="0.45"/><text x="384.0" y="219.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">gobdd</text>
+    <rect x="416" y="202" width="50" height="26" rx="8" fill="#161b22" stroke="#6EE7B7" stroke-opacity="0.45"/><text x="441.0" y="219.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">logic</text>
+    <rect x="473" y="202" width="50" height="26" rx="8" fill="#161b22" stroke="#6EE7B7" stroke-opacity="0.45"/><text x="498.0" y="219.5" text-anchor="middle" font-size="12" font-weight="600" fill="#c9d1d9">lexer</text>
+  </g>
+  <g>
+    <text x="40" y="282" font-size="10.5" font-weight="700" fill="#6e7681" letter-spacing="1.2">DATA</text>
+    <rect x="160" y="254" width="680" height="46" rx="10" fill="url(#found)" stroke="url(#fstroke)" stroke-opacity="0.7"/>
+    <text x="182" y="282" font-size="14" font-weight="700" fill="#e6edf3">libravdb</text>
+    <text x="257" y="282" font-size="12.5" fill="#8b949e">single-file embedded database · relational SQL · graph · vector · temporal</text>
+  </g>
+  <text x="40" y="346" font-size="11" fill="#6e7681">165 public repositories · December 2026</text>
+  <text x="840" y="346" text-anchor="end" font-size="11" font-weight="600" fill="#8b949e">xDarkicex</text>
+</svg>

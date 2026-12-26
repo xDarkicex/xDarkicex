@@ -1,340 +1,157 @@
 <div align="center">
 
-### Systems Engineer • Performance Specialist • Founder
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7B7,50:A78BFA,100:3B82F6&height=200&section=header&text=Gentry&fontSize=54&fontColor=ffffff&desc=Systems%20Engineer%20%C2%B7%20Zero-Allocation%20Go%20%C2%B7%20Founder&descAlignY=74&descSize=16&animation=fadeIn" alt="Gentry — Systems Engineer" />
 
-[![Header Wave](https://capsule-render.vercel.app/api?type=waving&color=0:6EE7B7,50:A78BFA,100:3B82F6&height=200&section=header&text=&fontSize=0&animation=fadeIn)](https://bitdev.io)
+<a href="https://github.com/xDarkicex/libravdb">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1200&color=6EE7B7&center=true&vCenter=true&width=780&height=64&lines=Systems%20Engineer%20%C2%B7%20Zero-Allocation%20Go;Author%20of%20LibraVDB%20%E2%80%94%20SQL%20%2B%20Graph%20%2B%20Vector%20%2B%20Temporal;Off-heap%20allocators%20%C2%B7%20lock-free%20caches%20%C2%B7%20SAT%20solvers;Local-first%20tooling%20for%20AI%20coding%20agents" alt="Systems Engineer · Zero-Allocation Go · Author of LibraVDB" />
+</a>
 
-</div>
+<br/>
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=24&duration=3000&pause=1000&color=6EE7B7&center=true&vCenter=true&multiline=false&width=600&height=60&lines=Zero-Allocation+Go+Systems+Engineer;190k%2B+req%2Fsec+Production+Systems;Custom+Memory+Allocators+%26+AI+Infrastructure;12%2B+Years+Production+Experience)](https://git.io/typing-svg)
-
-</div>
-
----
-
-<div align="center">
-
-### 🎯 **Professional Overview**
-
-```
-🏢 Founder & Principal Engineer
-⚡ Performance Focus: 190k+ req/sec production systems  
-🎯 Core Expertise: Zero-allocation Go, Memory Management, AI Systems
-🌍 Enterprise Experience: 12+ years architecting scalable systems
-📍 Location: California
-```
+![Focus](https://img.shields.io/badge/Focus-Zero--Allocation%20Go-6EE7B7?style=flat-square&labelColor=0d1117)
+![Database](https://img.shields.io/badge/Database-LibraVDB-A78BFA?style=flat-square&labelColor=0d1117)
+![Location](https://img.shields.io/badge/Location-California-3B82F6?style=flat-square&labelColor=0d1117)
+![Followers](https://img.shields.io/github/followers/xDarkicex?style=flat-square&label=followers&color=6EE7B7&labelColor=0d1117)
 
 </div>
 
 ---
 
-## 💡 **About Me**
+## 👤 About
 
-**Senior Systems Engineer** specializing in **high-performance backend architecture** and **zero-allocation system design**. I architect and build custom infrastructure components when existing solutions can't meet performance requirements – from memory allocators and routing frameworks to AI orchestration platforms processing **100,000+ operations daily**.
+**Systems engineer** building performance infrastructure in **Go** — and the author of **[LibraVDB](https://github.com/xDarkicex/libravdb)**, a single-file embedded database that answers relational, graph, vector and temporal queries from one SQL surface.
 
-<div align="center">
+My work sits where the abstraction runs out: off-heap memory allocators, lock-free caches, zero-allocation routers and classifiers, SWAR lexers, BDDs and CDCL SAT solvers. Lately that has centred on the **LibraVDB ecosystem** — the engine, its query lexer, a cognitive memory daemon with an MCP server, and CLI tooling that gives AI coding agents durable memory, workflows, messaging and execution on top of it.
 
-### **🛠️ Technology Stack & Expertise**
-
-<table align="center">
-<tr>
-<td align="center" width="25%">
-<h4>🔥 Primary Languages</h4>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="45" height="45"/>&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="Rust" width="45" height="45"/><br/>
-<strong>Go • Rust</strong>
-</td>
-<td align="center" width="25%">
-<h4>⚡ Performance Tools</h4>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/>&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="45" height="45"/><br/>
-<strong>Python • TypeScript</strong>
-</td>
-<td align="center" width="25%">
-<h4>☁️ Infrastructure</h4>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="45" height="45"/>&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"/><br/>
-<strong>AWS • Docker</strong>
-</td>
-<td align="center" width="25%">
-<h4>🗄️ Data Systems</h4>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="45" height="45"/>&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="45" height="45"/><br/>
-<strong>PostgreSQL • Kubernetes</strong>
-</td>
-</tr>
-</table>
-
-### **Specialized Engineering Capabilities**
-
-| Domain | Technologies | Performance Metrics |
-|:------:|:------------:|:------------------:|
-| **Memory Management** | Custom Allocators, LRU Caches, Zero-Allocation | Sub-microsecond allocation |
-| **Concurrent Systems** | Go Routines, Channels, Lock-Free Structures | 190k+ req/sec sustained |
-| **AI Infrastructure** | Multi-Model Orchestration, Swarm Intelligence | 100k+ ops/day processing |
-| **Web Frameworks** | Custom Go + HTMX/Tailwind, High-Performance APIs | <1ms response times |
-
-</div>
+| | |
+|:---|:---|
+| **Role** | Founder & systems engineer, independent practice |
+| **Location** | California |
+| **Focus** | Zero-allocation systems · embedded databases · reasoning engines · AI agent infrastructure |
+| **Primary stack** | Go · Rust · Python · C++ · TypeScript |
+| **Website** | [bitdev.io](https://bitdev.io) |
 
 ---
 
-## 🏆 **Featured Projects & Technical Achievements**
+## 🛠️ Stack & Languages
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xDarkicex&custom_title=Contribution%20Activity&bg_color=0d1117&color=6EE7B7&line=A78BFA&point=6EE7B7&area=true&hide_border=true" width="100%"/>
+  <img src="https://skillicons.dev/icons?i=go,rust,python,ts,js,c,cpp,linux,docker,postgres,redis,git,bash&perline=13" alt="Go, Rust, Python, TypeScript, JavaScript, C, C++, Linux, Docker, PostgreSQL, Redis, Git, Bash" />
 </div>
 
-### **🔥 Core Systems Engineering**
+<img src="assets/languages.svg" width="100%" alt="Language footprint — Go 52.9%, CSS/HTML 14.9%, JavaScript 10.9%, C 5.6%, Python 5.2%, C++ 3.4%, TypeScript 2.7%, Odin 1.0%, Shell 0.8%" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Area | What I build | Projects |
+|:---|:---|:---|
+| **Embedded databases** | Single-file engines answering SQL, graph, vector and temporal queries | `libravdb` · `lexer` · `mneme` |
+| **Memory & concurrency** | Off-heap allocators, lock-free caches, zero-allocation data structures | `memory` · `liteLRU` · `gobdd` |
+| **Networking & documents** | Radix routers, template runtimes, Markdown/HTML engines | `nanite` · `nanite-gsx` · `pupate` |
+| **Classification & inference** | Zero-allocation NLP, conformal prediction, request routing | `steady` · `switchboard` |
+| **Reasoning** | Classical, modal, temporal and fuzzy logic; CDCL SAT | `logic` · `gobdd` |
+| **Agent tooling** | Skills, task DAGs, relays, MCP servers, calculators | `libra-skill` · `mneme` · `libra-relay` · `libra-exec` · `calc-cli` |
 
-### 🚀 [**Nanite**](https://github.com/xDarkicex/nanite) - Production-Grade Go Router Framework
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://github.com/xDarkicex/nanite)
-[![Performance](https://img.shields.io/badge/Performance-190k+_req/sec-brightgreen?style=flat-square)]()
-[![Status](https://img.shields.io/badge/Status-Production_Ready-success?style=flat-square)]()
+---
 
-**High-performance HTTP router achieving 190,000+ requests/second in production**
-- Zero-allocation radix tree implementation with custom memory management
-- Enterprise-tested in high-load environments requiring sub-millisecond response times
-- Demonstrates mastery of Go runtime internals and algorithmic optimization
+## 🗄️ Flagship — LibraVDB
 
-```go
-// Enterprise-grade routing with zero allocations
-router := nanite.New()
-router.GET("/api/users/:id", userHandler)
-// Sustained 190k+ req/sec in production benchmarks
+<div align="center">
+
+[![Go](https://img.shields.io/badge/Go-1.25.7%2B-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue?style=flat-square)](https://github.com/xDarkicex/libravdb/blob/main/LICENSE)
+[![Stars](https://img.shields.io/github/stars/xDarkicex/libravdb?style=flat-square&label=stars&color=6EE7B7)](https://github.com/xDarkicex/libravdb)
+[![pgwire](https://img.shields.io/badge/pgwire-compatible-A78BFA?style=flat-square)](https://github.com/xDarkicex/libravdb)
+[![WAL](https://img.shields.io/badge/WAL-backed-3B82F6?style=flat-square)](https://github.com/xDarkicex/libravdb)
+
+*Relational tables, graph relationships, vector search and history in one file.*
+
+</div>
+
+**[LibraVDB](https://github.com/xDarkicex/libravdb)** embeds in your Go application. One SQL surface — and one query — can follow graph edges with `MATCH`, filter rows, rank matches by vector similarity with `<->`, and read the database as it was at a past LSN with `QueryAtLSN`. Storage is WAL-backed, and the daemon speaks `pgwire`.
+
+```sql
+SELECT r.id AS runbook, r.embedding <-> $symptoms AS distance
+FROM resources s JOIN MATCH (s)-[:USES]->(r)
+WHERE s.name = 'checkout' AND r.status = 'approved'
+ORDER BY distance, runbook
+LIMIT 1
 ```
 
-</td>
-<td width="50%" valign="top">
+### The LibraVDB ecosystem
 
-### 🧠 [**Slabby**](https://github.com/xDarkicex/slabby) - High-Performance Slab Allocator
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://github.com/xDarkicex/slabby)
-[![Memory](https://img.shields.io/badge/Memory-Zero_Allocation-orange?style=flat-square)]()
-[![Systems](https://img.shields.io/badge/Systems-Memory_Management-blue?style=flat-square)]()
-
-**Custom slab allocator optimized for high-frequency object allocation**
-- Eliminates garbage collection pressure in performance-critical paths
-- Pool-based memory management with configurable slab sizes
-- Reduces allocation overhead by 95%+ in high-throughput scenarios
-- Foundation component for zero-allocation system architecture
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🧮 [**LiteLRU**](https://github.com/xDarkicex/liteLRU) - Concurrent Cache Implementation
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://github.com/xDarkicex/liteLRU)
-[![Concurrency](https://img.shields.io/badge/Concurrency-Thread_Safe-purple?style=flat-square)]()
-[![Performance](https://img.shields.io/badge/Performance-Microsecond_Access-brightgreen?style=flat-square)]()
-
-**Production-ready LRU cache engineered for extreme concurrency**
-- Custom implementation prioritizing cache locality and minimal allocations
-- Lock-free design patterns for maximum throughput under contention
-- Benchmarked 10x faster than standard library alternatives
-- Critical component in microsecond-latency data retrieval systems
-
-</td>
-<td valign="top">
-
-### 🐱 [**Lynx**](https://github.com/xDarkicex/lynx) - AI Orchestration Platform
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/xDarkicex/lynx)
-[![AI](https://img.shields.io/badge/AI-Multi_Model-red?style=flat-square)]()
-[![Scale](https://img.shields.io/badge/Scale-100k+_ops/day-success?style=flat-square)]()
-
-**Enterprise AI pipeline automation with intelligent swarm orchestration**
-- Multi-model routing system with dynamic workload distribution
-- Automated task escalation and validation for mission-critical operations
-- Powers **VelocityLists** processing 100,000+ operations daily
-- Hybrid cloud deployment across AWS and Oracle Cloud infrastructure
-
-</td>
-</tr>
-</table>
+| Project | What it is | Stack |
+|:---|:---|:---:|
+| **[libravdb](https://github.com/xDarkicex/libravdb)** | Single-file embedded database — relational SQL, graph, vector, temporal | Go |
+| **[lexer](https://github.com/xDarkicex/lexer)** | SWAR-accelerated lexer for the LibraVDB query language | Go |
+| **[mneme](https://github.com/xDarkicex/mneme)** | Spec-driven task DAG & durable project memory for humans and coding agents | Go |
+| **[libra-skill](https://github.com/xDarkicex/libra-skill)** | Versioned, queryable knowledge and durable workflows for coding agents — one Go CLI, no daemon | Go |
+| **[libra-skill-hub](https://github.com/xDarkicex/libra-skill-hub)** | Published skill library (11 skills) for the libra-skill CLI | Skills |
+| **[libra-relay](https://github.com/xDarkicex/libra-relay)** | Zero-daemon embedded multi-agent communication relay over per-project LibraVDB | Go |
+| **[libra-exec](https://github.com/xDarkicex/libra-exec)** | Deterministic, parent-authored delegated execution over LibraVDB | Go |
+| **[mcp-libravdb-server](https://github.com/xDarkicex/mcp-libravdb-server)** | Official MCP server for the libravdbd cognitive memory kernel | Go |
+| **[openclaw-memory-libravdb](https://github.com/xDarkicex/openclaw-memory-libravdb)** | Local-first memory engine for OpenClaw — hybrid vector recall, compaction, gating (npm) | TypeScript |
+| **[hermes-memory-libravdb](https://github.com/xDarkicex/hermes-memory-libravdb)** | Official Hermes libraVDB memory plugin | Python |
 
 ---
 
-### **🛠️ Advanced Engineering Projects**
+## 🧱 Core Systems & Libraries
 
-<table>
-<tr>
-<td width="33%" valign="top">
+Built for zero allocations, off-heap memory and deterministic behaviour on hot paths.
 
-### 🛡️ [**YouTube AdBlocker**](https://github.com/xDarkicex/youtube-adblocker) - Advanced Browser Automation
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://github.com/xDarkicex/youtube-adblocker)
-[![Automation](https://img.shields.io/badge/Browser-Automation-blue?style=flat-square)]()
-[![Performance](https://img.shields.io/badge/Performance-Real_Time-brightgreen?style=flat-square)]()
-
-**Sophisticated content filtering system using advanced browser automation**
-- Real-time DOM manipulation with microsecond response times
-- Complex JavaScript execution context management
-- Demonstrates reverse engineering capabilities and browser internals expertise
-
-</td>
-<td width="33%" valign="top">
-
-### 💡 [**Luminance**](https://github.com/xDarkicex/luminance) - Image Compression Codec
-[![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://github.com/xDarkicex/luminance)
-[![Performance](https://img.shields.io/badge/Performance-Optimized-orange?style=flat-square)]()
-[![Enterprise](https://img.shields.io/badge/Enterprise-WordPress_Plugin-purple?style=flat-square)]()
-
-**Custom compression algorithms architected for enterprise deployment**
-- High-performance Rust implementation optimized for embedded systems
-- WordPress plugin integration serving enterprise content management
-- 40%+ compression improvement over industry standards
-
-</td>
-<td width="33%" valign="top">
-
-### ⚙️ [**Logic - Advanced Logic & SAT Library**](https://github.com/xDarkicex/logic/tree/R2.2)
-[![Go](https://img.shields.io/badge/Go-Logic_Library-blue?style=flat-square&logo=go&logoColor=white)](https://github.com/xDarkicex/logic/tree/R2.2)
-[![Advanced](https://img.shields.io/badge/Logic-SAT_Solver-purple?style=flat-square)]()
-
-**Advanced boolean logic and SAT solving for Go**
-- Production-ready ecosystem contribution
-- **Modern CDCL** SAT solver with conflict-driven clause learning and XOR support
-- Comprehensive boolean logic engine with truth-table generation and circuit simulation
-
-</td>
-</tr>
-</table>
+| Project | What it does | Stack |
+|:---|:---|:---:|
+| **[nanite](https://github.com/xDarkicex/nanite)** | Radix HTTP router for Go — Express-style API, middleware, WebSocket. ~654 ns/op static and ~491 ns/op with params at **0 allocs/op** on Apple M2 (Go 1.25.7) | Go |
+| **[nanite-gsx](https://github.com/xDarkicex/nanite-gsx)** | React-style template file format for Go and the nanite framework | Go |
+| **[memory](https://github.com/xDarkicex/memory)** | Off-heap allocator — lock-free slab allocation, generation-safe `Reset`, huge page support | Go |
+| **[steady](https://github.com/xDarkicex/steady)** | Zero-allocation text classification — byte-level n-gram embeddings, OVA logistic regression, Platt scaling, conformal prediction; sub-millisecond, GC-free | Go |
+| **[switchboard](https://github.com/xDarkicex/switchboard)** | Zero-alloc, mmap-backed AI proxy — classifies video-generation prompts across 8 dimensions and routes to the cheapest capable provider | Go |
+| **[liteLRU](https://github.com/xDarkicex/liteLRU)** | 100% lock-free LRU cache with a hybrid memory architecture, built for the nanite router's hot path | Go |
+| **[gobdd](https://github.com/xDarkicex/gobdd)** | Zero-allocation OBDDs for Go — full Buddy parity, off-heap memory, level indirection, modal logic integration | Go |
+| **[logic](https://github.com/xDarkicex/logic)** | Complete reasoning engine in pure Go — classical, Kissat-derived CDCL SAT, modal (Kripke), LTL/epistemic, fuzzy; 670+ tests, race-clean | Go |
+| **[pupate](https://github.com/xDarkicex/pupate)** | High-throughput Markdown ⇄ HTML conversion and document ingestion engine with pooled SoA storage | Go |
+| **[calc-cli](https://github.com/xDarkicex/calc-cli)** | Deterministic math & bitwise calculator for AI agents — exact rationals, symbolic algebra, JSON/JSONL — built on libqalculate | Go · C++ |
+| **[pidpeek](https://github.com/xDarkicex/pidpeek)** | Cross-platform process metrics (RSS, VMS, CPU time, threads) — no CGO, no shell execution | Go |
 
 ---
 
-## 📊 **GitHub Analytics & Performance Metrics**
+## 🗺️ The Stack at a Glance
+
+<img src="assets/stack.svg" width="100%" alt="The stack at a glance: agent tooling (libra-skill, mneme, libra-relay, libra-exec, mcp-libravdb-server, openclaw-memory), services (switchboard, calc-cli, nanite, nanite-gsx, pupate), primitives (memory, liteLRU, steady, gobdd, logic, lexer) and libravdb" />
+
+---
+
+## 📊 GitHub
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=xDarkicex&show_icons=true&theme=react&hide_border=true&bg_color=20232a&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-</td>
-<td align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xDarkicex&layout=compact&theme=react&hide_border=true&bg_color=20232a&title_color=58a6ff&text_color=c9d1d9&exclude_repo=algorithms" alt="Top Languages" />
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-<img src="https://streak-stats.demolab.com/?user=xDarkicex&theme=react&hide_border=true&background=20232a&stroke=58a6ff&ring=58a6ff&fire=58a6ff&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=58a6ff&sideLabels=58a6ff" alt="GitHub Streak" />
-</td>
-</tr>
-</table>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xDarkicex&theme=github_dark" alt="xDarkicex — GitHub profile summary and contribution graph" width="90%" />
+
+<img src="https://streak-stats.demolab.com/?user=xDarkicex&theme=dark&hide_border=true&background=0d1117&stroke=30363d&ring=6EE7B7&fire=A78BFA&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=6EE7B7&sideLabels=8b949e&dates=6e7681" alt="GitHub streak stats" width="70%" />
 
 </div>
 
 ---
 
-## 💼 **Enterprise Impact & Business Metrics**
+## 🎯 How I Engineer
 
-<div align="center">
+- **Zero allocations in hot paths.** Heap traffic is a design decision. I default it to none and prove it with `go test -benchmem`.
+- **Own the primitive.** When the ecosystem stops one abstraction short — allocators, caches, routers, lexers, parsers, solvers — I build it.
+- **Benchmarks over adjectives.** Numbers come from named hardware and reproducible benchmarks, not marketing.
+- **One binary, one file.** Tools should be embeddable: a single CLI, a single database file, no daemon when the work doesn't need one. (`libra-skill` ships with zero daemon and zero LLM calls.)
+- **Measure, then optimise.** Algorithmic improvements first; micro-optimisation only after profiling says so.
 
-| **Performance Engineering** | **Business Systems** | **AI Infrastructure** |
-|:---:|:---:|:---:|
-| **190k+** req/sec routing systems | **100k+** daily operations processed | Multi-model orchestration platform |
-| **Sub-millisecond** response times | **99.9%** uptime SLA compliance | Automated task escalation systems |
-| **Zero-allocation** memory management | Enterprise security architecture | Hybrid cloud deployment automation |
-| **95%+** reduction in GC pressure | Mission-critical system reliability | Intelligent workload distribution |
+## 🔭 Current Focus — 2026
 
-</div>
-
-### **Quantifiable Business Achievements**
-
-🏗️ **Engineering**: Architected high-performance web systems serving clients across multiple industry verticals
-
-📊 **VelocityLists Platform**: Engineered AI-driven data processing pipeline handling 100,000+ records daily with bulletproof 99.9% reliability SLA
-
-⚡ **Performance Systems**: Built and deployed production systems achieving 190,000+ requests/second through algorithmic optimization and zero-allocation design
-
-🤖 **AI Infrastructure**: Designed and implemented swarm intelligence platform orchestrating complex workloads across hybrid cloud environments
-
----
-
-## 🎯 **Engineering Philosophy & Technical Leadership**
-
-<div align="center">
-
-```ascii
-╔══════════════════════════════════════════════════════════════════════════╗
-║  "Master your stack end-to-end through years of deliberate practice.     ║
-║   Performance is not an accident – it's the result of principled         ║
-║   engineering and deep system understanding."                            ║
-╚══════════════════════════════════════════════════════════════════════════╝
-```
-
-</div>
-
-### **Core Engineering Principles**
-
-🎯 **Performance-First Architecture**: Zero-allocation design patterns and machine sympathy in all critical execution paths
-
-🛠️ **Pragmatic Technology Selection**: Choose tools based on rigorous technical analysis and business requirements, not industry trends
-
-⚡ **Build vs. Buy Methodology**: Develop custom solutions when existing tools cannot meet performance, reliability, or security requirements
-
-🏗️ **Production-Oriented Development**: Design systems for operational excellence, comprehensive monitoring, and long-term maintainability
-
-🧠 **Algorithmic Optimization**: Focus on fundamental algorithmic improvements before micro-optimizations
-
----
-
-## 🔥 **Current Engineering Focus (2025)**
-
-<div align="center">
-
-### **Strategic Technical Initiatives**
-
-| Project | Technology | Business Impact |
-|:-------:|:----------:|:-------------:|
-| **VelocityLists Scaling** | AI + Go + Hybrid Cloud | 500k+ daily operations |
-| **Rust Migration** | Rust + WebAssembly | Memory safety guarantees |
-| **Advanced AI Orchestration** | Python + Multi-Cloud | Dynamic resource allocation |
-| **Nanite Evolution** | Go + Zero-Allocation | Next-gen middleware architecture |
-
-</div>
-
-🚀 **VelocityLists Expansion**: Engineering automated lead generation platform with advanced AI integration
-
-🦀 **Strategic Rust Adoption**: Migrating safety-critical system components from Go to Rust for memory safety and performance guarantees
-
-🧠 **AI Infrastructure Evolution**: Building next-generation multi-model swarm intelligence with dynamic resource allocation across cloud providers
-
-⚡ **Nanite Framework Advancement**: Developing next-generation middleware architecture while maintaining zero-allocation performance characteristics
-
-🏗️ **Enterprise Performance Consulting**: Leading optimization engagements for enterprise clients requiring high-scale backend system improvements
-
----
-
-## 📈 **Technical Leadership & Domain Expertise**
-
-**🏛️ Systems Architecture**: Designing and implementing scalable backend systems processing millions of operations with enterprise-grade reliability
-
-**⚡ Performance Engineering**: Advanced profiling, optimization, and algorithmic improvements for production workloads requiring extreme performance
-
-**👥 Technical Leadership**: Mentoring engineering teams on performance-oriented development practices and system design principles
-
-**🔍 Technology Strategy**: Making critical build-vs-buy decisions and technology stack selections for enterprise-scale systems
-
-**🛡️ Production Operations**: Architecting systems for operational excellence, comprehensive monitoring, and 99.9%+ reliability at scale
-
-### **🚀 Enterprise Performance Consulting & Custom System Architecture Available**
-*Specializing in zero-allocation systems, high-performance backends, and AI infrastructure*
-
-**📞 Ready to architect your next high-performance system**
-
-![Profile Views](https://komarev.com/ghpvc/?username=xDarkicex&label=Profile%20Views&color=0e75b6&style=for-the-badge)
-
-</div>
+- **LibraVDB** — advancing the engine, the pgwire surface and temporal queries
+- **Agent infrastructure** — `libra-skill`, `libra-relay`, `libra-exec` and `mneme` for Claude Code, Codex, Cursor and other agents
+- **Zero-allocation libraries** — `nanite` / `nanite-gsx`, `steady`, `memory`, `switchboard`
+- **Reasoning engine** — `logic` and `gobdd`
 
 ---
 
 <div align="center">
 
-[![Footer Wave](https://capsule-render.vercel.app/api?type=waving&color=0:0066CC,100:00D9FF&height=200&section=footer&text=Available%20for%20Enterprise%20Consulting&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=70)](https://rm-rf.sh)
+**[GitHub](https://github.com/xDarkicex)** · **[Website](https://bitdev.io)** · **[LibraVDB](https://github.com/xDarkicex/libravdb)**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7B7,50:A78BFA,100:3B82F6&height=140&section=footer" alt="" />
 
 </div>
