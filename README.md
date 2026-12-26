@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7B7,50:A78BFA,100:3B82F6&height=200&section=header&text=Gentry&fontSize=54&fontColor=ffffff&desc=Systems%20Engineer%20%C2%B7%20Zero-Allocation%20Go%20%C2%B7%20Founder&descAlignY=74&descSize=16&animation=fadeIn" alt="Gentry — Systems Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7B7,50:A78BFA,100:3B82F6&height=200&section=header&text=Gentry&fontSize=50&fontColor=ffffff&desc=Systems%20Engineer%20%C2%B7%20Zero-Allocation%20Go%20%C2%B7%20Founder&fontAlignY=36&descAlignY=57&descSize=16&animation=fadeIn" alt="Gentry — Systems Engineer" />
 
 <a href="https://github.com/xDarkicex/libravdb">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1200&color=6EE7B7&center=true&vCenter=true&width=780&height=64&lines=Systems%20Engineer%20%C2%B7%20Zero-Allocation%20Go;Author%20of%20LibraVDB%20%E2%80%94%20SQL%20%2B%20Graph%20%2B%20Vector%20%2B%20Temporal;Off-heap%20allocators%20%C2%B7%20lock-free%20caches%20%C2%B7%20SAT%20solvers;Local-first%20tooling%20for%20AI%20coding%20agents" alt="Systems Engineer · Zero-Allocation Go · Author of LibraVDB" />
