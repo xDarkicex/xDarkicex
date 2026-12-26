@@ -29,7 +29,7 @@ My work sits where the abstraction runs out: off-heap memory allocators, lock-fr
 | **Location** | California |
 | **Focus** | Zero-allocation systems · embedded databases · reasoning engines · AI agent infrastructure |
 | **Primary stack** | Go · Rust · Python · C++ · TypeScript |
-| **Website** | [bitdev.io](https://bitdev.io) |
+| **Website** | [libravdb.com](https://libravdb.com) — LibraVDB Memory |
 
 ---
 
@@ -152,7 +152,7 @@ Built for zero allocations, off-heap memory and deterministic behaviour on hot p
 
 <div align="center">
 
-**[GitHub](https://github.com/xDarkicex)** · **[Website](https://bitdev.io)** · **[LibraVDB](https://github.com/xDarkicex/libravdb)**
+**[GitHub](https://github.com/xDarkicex)** · **[libravdb.com](https://libravdb.com)** · **[LibraVDB](https://github.com/xDarkicex/libravdb)**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6EE7B7,50:A78BFA,100:3B82F6&height=140&section=footer" alt="" />
 
