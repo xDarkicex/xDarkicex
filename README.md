@@ -17,7 +17,7 @@
 
 ---
 
-## 👤 About
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%236EE7B7&width=24&height=24" width="24" height="24" alt="" /> About
 
 **Systems engineer** building performance infrastructure in **Go** — and the author of **[LibraVDB](https://github.com/xDarkicex/libravdb)**, a single-file embedded database that answers relational, graph, vector and temporal queries from one SQL surface.
 
@@ -33,7 +33,7 @@ My work sits where the abstraction runs out: off-heap memory allocators, lock-fr
 
 ---
 
-## 🛠️ Stack & Languages
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%23A78BFA&width=24&height=24" width="24" height="24" alt="" /> Stack & Languages
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=go,rust,python,ts,js,c,cpp,linux,docker,postgres,redis,git,bash&perline=13" alt="Go, Rust, Python, TypeScript, JavaScript, C, C++, Linux, Docker, PostgreSQL, Redis, Git, Bash" />
@@ -52,12 +52,12 @@ My work sits where the abstraction runs out: off-heap memory allocators, lock-fr
 
 ---
 
-## 🗄️ Flagship — LibraVDB
+## <img src="https://api.iconify.design/lucide/database.svg?color=%236EE7B7&width=24&height=24" width="24" height="24" alt="" /> Flagship — LibraVDB
 
 <div align="center">
 
 [![Go](https://img.shields.io/badge/Go-1.25.7%2B-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue?style=flat-square)](https://github.com/xDarkicex/libravdb/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue?style=flat-square)](https://github.com/xDarkicex/libravdb/blob/master/LICENSE)
 [![Stars](https://img.shields.io/github/stars/xDarkicex/libravdb?style=flat-square&label=stars&color=6EE7B7)](https://github.com/xDarkicex/libravdb)
 [![pgwire](https://img.shields.io/badge/pgwire-compatible-A78BFA?style=flat-square)](https://github.com/xDarkicex/libravdb)
 [![WAL](https://img.shields.io/badge/WAL-backed-3B82F6?style=flat-square)](https://github.com/xDarkicex/libravdb)
@@ -66,15 +66,40 @@ My work sits where the abstraction runs out: off-heap memory allocators, lock-fr
 
 </div>
 
-**[LibraVDB](https://github.com/xDarkicex/libravdb)** embeds in your Go application. One SQL surface — and one query — can follow graph edges with `MATCH`, filter rows, rank matches by vector similarity with `<->`, and read the database as it was at a past LSN with `QueryAtLSN`. Storage is WAL-backed, and the daemon speaks `pgwire`.
+**[LibraVDB](https://github.com/xDarkicex/libravdb)** embeds in your Go application — relational tables, graph relationships, vector search and temporal history in one database file, through one SQL surface. Storage is WAL-backed, and the daemon speaks `pgwire`.
+
+One statement can use all of them at once: pin a historical snapshot, follow causal lineage, traverse a graph edge, join and filter in SQL, and rank by vector distance.
 
 ```sql
-SELECT r.id AS runbook, r.embedding <-> $symptoms AS distance
-FROM resources s JOIN MATCH (s)-[:USES]->(r)
-WHERE s.name = 'checkout' AND r.status = 'approved'
-ORDER BY distance, runbook
-LIMIT 1
+WITH events AS (
+  SELECT event_id, cause_id, provenance, note_id FROM alerts AS OF LSN $known
+), effects AS (
+  SELECT target, note_id, hops, path_provenance FROM causal_lineage('events','a') l
+), links AS (
+  MATCH (s {id:'log'})-[:SUPPORTS]->(n)
+  RETURN n.id AS note, n.team AS team, n.vec AS embedding
+)
+SELECT e.target AS event, g.note AS note, e.hops AS depth,
+       e.path_provenance AS evidence, g.embedding <-> $q AS dist
+FROM effects e JOIN links g ON e.note_id = g.note
+WHERE g.team = 'ops'
+ORDER BY dist, note LIMIT 1
 ```
+
+- **Temporal** — `AS OF LSN` pins alerts, graph edges, team properties and embeddings to one committed view
+- **Causal** — `causal_lineage` follows parent IDs from alert `a`
+- **Graph** — `MATCH` requires a direct `SUPPORTS` edge
+- **SQL** — the join matches on note ID; the team predicate filters the candidates
+- **Vector** — `<->` (squared L2) ranks the surviving embeddings
+
+Bound to two different commits, the same statement returns different evidence as a new edge becomes visible:
+
+| Snapshot | Event | Note | Depth | Evidence | Squared L2 |
+|:---|:---:|:---:|:---:|:---|:---:|
+| `before` | `b` | `trace` | 1 | `sensor` | 1 |
+| `after` | `c` | `fix` | 2 | `sensor → review` | 0 |
+
+More recipes — historical routes, semantic drift, bitemporal audits, causal lineage — in the [unified query cookbook](https://github.com/xDarkicex/libravdb/blob/master/docs/unified-query-cookbook.md).
 
 ### The LibraVDB ecosystem
 
@@ -95,7 +120,7 @@ LIMIT 1
 
 ---
 
-## 🧱 Core Systems & Libraries
+## <img src="https://api.iconify.design/lucide/cpu.svg?color=%233B82F6&width=24&height=24" width="24" height="24" alt="" /> Core Systems & Libraries
 
 Built for zero allocations, off-heap memory and deterministic behaviour on hot paths.
 
@@ -115,13 +140,13 @@ Built for zero allocations, off-heap memory and deterministic behaviour on hot p
 
 ---
 
-## 🗺️ The Stack at a Glance
+## <img src="https://api.iconify.design/lucide/network.svg?color=%23A78BFA&width=24&height=24" width="24" height="24" alt="" /> The Stack at a Glance
 
 <img src="assets/stack.svg" width="100%" alt="The stack at a glance: agent tooling (libra-skill, mneme, libra-relay, libra-exec, mcp-libravdb-server, openclaw-memory), services (switchboard, calc-cli, nanite, nanite-gsx, pupate), primitives (memory, liteLRU, steady, gobdd, logic, lexer) and libravdb" />
 
 ---
 
-## 📊 GitHub
+## <img src="https://api.iconify.design/simple-icons/github.svg?color=%23c9d1d9&width=24&height=24" width="24" height="24" alt="" /> GitHub
 
 <div align="center">
 
@@ -133,7 +158,7 @@ Built for zero allocations, off-heap memory and deterministic behaviour on hot p
 
 ---
 
-## 🎯 How I Engineer
+## <img src="https://api.iconify.design/lucide/compass.svg?color=%236EE7B7&width=24&height=24" width="24" height="24" alt="" /> How I Engineer
 
 - **Zero allocations in hot paths.** Heap traffic is a design decision. I default it to none and prove it with `go test -benchmem`.
 - **Own the primitive.** When the ecosystem stops one abstraction short — allocators, caches, routers, lexers, parsers, solvers — I build it.
@@ -141,7 +166,7 @@ Built for zero allocations, off-heap memory and deterministic behaviour on hot p
 - **One binary, one file.** Tools should be embeddable: a single CLI, a single database file, no daemon when the work doesn't need one. (`libra-skill` ships with zero daemon and zero LLM calls.)
 - **Measure, then optimise.** Algorithmic improvements first; micro-optimisation only after profiling says so.
 
-## 🔭 Current Focus — 2026
+## <img src="https://api.iconify.design/lucide/target.svg?color=%233B82F6&width=24&height=24" width="24" height="24" alt="" /> Current Focus — 2026
 
 - **LibraVDB** — advancing the engine, the pgwire surface and temporal queries
 - **Agent infrastructure** — `libra-skill`, `libra-relay`, `libra-exec` and `mneme` for Claude Code, Codex, Cursor and other agents
